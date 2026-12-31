@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">EnMon</string>
+    <string name="hello_user">Hi, this is EnMon ;)</string>
+    <string name="stats_by_time">STATISTIC BY TIME</string>
+    <string name="stats_by_channels">STATISTIC BY CHANNELS</string>
+    <string name="watch_stas">STATISTIC</string>
+    <string name="blue_find">FIND YOUR ENMON</string>
+    <string name="status">STATUS</string>
+    <string name="get_back">GET BACK</string>
+    <string name="settings">SETTINGS</string>
+    <string name="channel_1">Channel 1; Priority: </string>
+    <string name="channel_2">Channel 2; Priority: </string>
+    <string name="channel_3">Channel 3; Priority: </string>
+    <string name="channel_4">Channel 4; Priority: </string>
+    <string name="set_limit">Set limit</string>
+</resources>
